@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZenHQ | Clan Community</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- خلفية متحركة -->
+    <div class="background">
+        <div class="stars"></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-symbol">Z</span>
+            <span>Zen<span>HQ</span></span>
+        </a>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#leaderboard">المتصدرين</a>
+            <a href="#tournaments">البطولات</a>
+            <a href="#schedule">الجدول</a>
+        </nav>
+
+        <button class="nav-button" onclick="openRegister()">
+            تسجيل بطولة
+        </button>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    ZENHQ CLAN COMMUNITY
+                </div>
+
+                <h1>
+                    أهلاً بك في
+                    <strong>ZenHQ</strong>
+                </h1>
+
+                <p>
+                    مجتمع الكلان الخاص بك.
+                    تابع أفضل اللاعبين، القتلات، البطولات
+                    والتحديات في مكان واحد.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#leaderboard" class="btn primary">
+                        <span>🏆</span>
+                        لوحة الشرف
+                    </a>
+
+                    <a href="#tournaments" class="btn secondary">
+                        <span>⚔️</span>
+                        استكشف البطولات
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="hero-stat">
+                        <strong class="counter" data-target="128">0</strong>
+                        <span>عضو</span>
+                    </div>
+
+                    <div class="line"></div>
+
+                    <div class="hero-stat">
+                        <strong class="counter" data-target="12840">0</strong>
+                        <span>قتلة</span>
+                    </div>
+
+                    <div class="line"></div>
+
+                    <div class="hero-stat">
+                        <strong class="counter" data-target="24">0</strong>
+                        <span>بطولة</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-card">
+
+                <div class="card-top">
+                    <span>ZENHQ</span>
+                    <span class="live">● LIVE</span>
+                </div>
+
+                <div class="rank-icon">
+                    🏆
+                </div>
+
+                <h2>CLAN CHAMPIONS</h2>
+
+                <p>
+                    أقوى لاعبي الكلان في مكان واحد
+                </p>
+
+                <div class="mini-player">
+                    <div class="avatar">Z</div>
+
+                    <div>
+                        <strong>Zen Player</strong>
+                        <small>Top Fragger</small>
+                    </div>
+
+                    <b>#01</b>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEADERBOARD -->
+        <section class="section" id="leaderboard">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">TOP PLAYERS</span>
+                    <h2>🏆 لوحة الشرف</h2>
+                    <p>أفضل لاعبي ZenHQ حسب عدد القتلات</p>
+                </div>
+
+                <button class="filter-btn" onclick="sortPlayers()">
+                    ↕ ترتيب القتلات
+                </button>
+
+            </div>
+
+
+            <div class="podium">
+
+                <div class="player-card second">
+                    <div class="place">02</div>
+                    <div class="avatar big">A</div>
+                    <h3>Alpha</h3>
+                    <span>ACE PLAYER</span>
+                    <strong>2,940 <small>KILLS</small></strong>
+                </div>
+
+                <div class="player-card first">
+
+                    <div class="crown">👑</div>
+                    <div class="place">01</div>
+
+                    <div class="avatar big gold">Z</div>
+
+                    <h3>Zen</h3>
+
+                    <span>CLAN MVP</span>
+
+                    <strong>4,280 <small>KILLS</small></strong>
+
+                </div>
+
+                <div class="player-card third">
+                    <div class="place">03</div>
+                    <div class="avatar big">K</div>
+                    <h3>Killer</h3>
+                    <span>ELITE</span>
+                    <strong>2,610 <small>KILLS</small></strong>
+                </div>
+
+            </div>
+
+
+            <div class="leaderboard-list">
+
+                <div class="leader-row">
+                    <span class="number">04</span>
+                    <div class="avatar small">R</div>
+                    <div class="player-name">
+                        <strong>Raven</strong>
+                        <span>Elite Member</span>
+                    </div>
+                    <strong class="kills">2,340</strong>
+                    <span class="kill-label">KILLS</span>
+                </div>
+
+                <div class="leader-row">
+                    <span class="number">05</span>
+                    <div class="avatar small">N</div>
+                    <div class="player-name">
+                        <strong>Nero</strong>
+                        <span>Elite Member</span>
+                    </div>
+                    <strong class="kills">2,110</strong>
+                    <span class="kill-label">KILLS</span>
+                </div>
+
+                <div class="leader-row">
+                    <span class="number">06</span>
+                    <div class="avatar small">S</div>
+                    <div class="player-name">
+                        <strong>Shadow</strong>
+                        <span>Member</span>
+                    </div>
+                    <strong class="kills">1,980</strong>
+                    <span class="kill-label">KILLS</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOURNAMENTS -->
+        <section class="section" id="tournaments">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">COMPETITIONS</span>
+                    <h2>⚔️ البطولات</h2>
+                    <p>شارك في المنافسات القادمة</p>
+                </div>
+
+            </div>
+
+
+            <div class="tournament-grid">
+
+                <article class="tournament-card">
+
+                    <div class="tournament-icon">⚔️</div>
+
+                    <span class="tag">1V1</span>
+
+                    <h3>Zen 1v1 Championship</h3>
+
+                    <p>
+                        بطولة فردية لأقوى لاعبي الكلان.
+                    </p>
+
+                    <div class="tournament-info">
+                        <span>👥 32 لاعب</span>
+                        <span>🏆 $100</span>
+                        <span>📅 20 أغسطس</span>
+                    </div>
+
+                    <button onclick="openRegister('Zen 1v1 Championship')">
+                        سجل الآن
+                        <span>→</span>
+                    </button>
+
+                </article>
+
+
+                <article class="tournament-card featured">
+
+                    <div class="featured-label">
+                        FEATURED
+                    </div>
+
+                    <div class="tournament-icon">🔥</div>
+
+                    <span class="tag">CLAN WARS</span>
+
+                    <h3>Zen Clan Wars</h3>
+
+                    <p>
+                        واجه أقوى الفرق وأثبت أن فريقك هو الأفضل.
+                    </p>
+
+                    <div class="tournament-info">
+                        <span>👥 8 Clans</span>
+                        <span>🏆 $250</span>
+                        <span>📅 25 أغسطس</span>
+                    </div>
+
+                    <button onclick="openRegister('Zen Clan Wars')">
+                        سجل فريقك
+                        <span>→</span>
+                    </button>
+
+                </article>
+
+
+                <article class="tournament-card">
+
+                    <div class="tournament-icon">💀</div>
+
+                    <span class="tag">ELITE</span>
+
+                    <h3>Deathmatch Night</h3>
+
+                    <p>
+                        تحدي سريع لأعضاء الكلان كل أسبوع.
+                    </p>
+
+                    <div class="tournament-info">
+                        <span>👥 16 لاعب</span>
+                        <span>🏆 $50</span>
+                        <span>📅 30 أغسطس</span>
+                    </div>
+
+                    <button onclick="openRegister('Deathmatch Night')">
+                        سجل الآن
+                        <span>→</span>
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRACKET -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">TOURNAMENT BRACKET</span>
+                    <h2>🌳 شجرة التصفيات</h2>
+                    <p>Zen 1v1 Championship</p>
+                </div>
+
+            </div>
+
+
+            <div class="bracket">
+
+                <div class="round">
+
+                    <h4>ROUND 1</h4>
+
+                    <div class="match">
+                        <span>Zen</span>
+                        <b>2</b>
+                    </div>
+
+                    <div class="match">
+                        <span>Raven</span>
+                        <b>0</b>
+                    </div>
+
+                    <div class="match">
+                        <span>Alpha</span>
+                        <b>2</b>
+                    </div>
+
+                    <div class="match">
+                        <span>Nero</span>
+                        <b>1</b>
+                    </div>
+
+                </div>
+
+
+                <div class="round">
+
+                    <h4>SEMIFINAL</h4>
+
+                    <div class="match">
+                        <span>Zen</span>
+                        <b>2</b>
+                    </div>
+
+                    <div class="match">
+                        <span>Alpha</span>
+                        <b>1</b>
+                    </div>
+
+                </div>
+
+
+                <div class="round">
+
+                    <h4>FINAL</h4>
+
+                    <div class="match final-match">
+                        <span>🏆 Zen</span>
+                        <b>?</b>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCHEDULE -->
+        <section class="section" id="schedule">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">UPCOMING EVENTS</span>
+                    <h2>📅 جدول البطولات</h2>
+                    <p>لا تفوت أي حدث قادم</p>
+                </div>
+
+            </div>
+
+
+            <div class="timeline">
+
+                <div class="event">
+
+                    <div class="date">
+                        <strong>20</strong>
+                        <span>AUG</span>
+                    </div>
+
+                    <div class="event-content">
+                        <span class="event-type">1V1</span>
+                        <h3>Zen 1v1 Championship</h3>
+                        <p>بداية البطولة الساعة 8:00 مساءً</p>
+                    </div>
+
+                    <span class="event-status">UPCOMING</span>
+
+                </div>
+
+
+                <div class="event">
+
+                    <div class="date">
+                        <strong>25</strong>
+                        <span>AUG</span>
+                    </div>
+
+                    <div class="event-content">
+                        <span class="event-type">CLAN WARS</span>
+                        <h3>Zen Clan Wars</h3>
+                        <p>بداية المواجهات الساعة 9:00 مساءً</p>
+                    </div>
+
+                    <span class="event-status">UPCOMING</span>
+
+                </div>
+
+
+                <div class="event">
+
+                    <div class="date">
+                        <strong>30</strong>
+                        <span>AUG</span>
+                    </div>
+
+                    <div class="event-content">
+                        <span class="event-type">EVENT</span>
+                        <h3>Deathmatch Night</h3>
+                        <p>تحدي أسبوعي لأعضاء الكلان</p>
+                    </div>
+
+                    <span class="event-status">UPCOMING</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- REGISTER MODAL -->
+    <div class="modal" id="registerModal">
+
+        <div class="modal-box">
+
+            <button class="close" onclick="closeRegister()">×</button>
+
+            <span class="eyebrow">TOURNAMENT REGISTRATION</span>
+
+            <h2>التسجيل في البطولة</h2>
+
+            <p id="selectedTournament">
+                اختر البطولة التي تريد التسجيل بها
+            </p>
+
+            <form onsubmit="submitRegister(event)">
+
+                <label>
+                    اسم اللاعب
+                    <input type="text" id="playerName" placeholder="اكتب اسمك" required>
+                </label>
+
+                <label>
+                    Discord ID
+                    <input type="text" placeholder="username" required>
+                </label>
+
+                <label>
+                    نوع التسجيل
+
+                    <select>
+                        <option>لاعب فردي</option>
+                        <option>Clan Wars</option>
+                    </select>
+
+                </label>
+
+                <button class="submit-btn">
+                    تأكيد التسجيل 🚀
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            ZEN<span>HQ</span>
+        </div>
+
+        <p>
+            Built for the clan. Designed for champions.
+        </p>
+
+        <span>© 2026 ZenHQ</span>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
